@@ -1,8 +1,9 @@
 from django.core.management.base import BaseCommand
 from api.models import MenuItem
 
+
 class Command(BaseCommand):
-    help = 'Seeds the database with initial Little Lemon menu items'
+    help = "Seeds the database with initial Little Lemon menu items"
 
     def handle(self, *args, **kwargs):
         items = [
@@ -29,4 +30,5 @@ class Command(BaseCommand):
                     "image_url": image_url,
                 },
             )
+
         self.stdout.write(self.style.SUCCESS("Menu seeded successfully!"))
