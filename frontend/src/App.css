@@ -142,7 +142,7 @@ select {
 .filter-btn.active,
 .filter-btn:hover {
   background: #495e57;
-  color: #ffffff'
+  color: #ffffff;
 }
 .menu-grid {
 display: grid;
