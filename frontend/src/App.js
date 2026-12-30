@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 
-const API_BASE_URL = 'https://onrender.com';
+const API_BASE_URL = 'https://little-lemon-fullstack-rust.vercel.app';
 
 function App() {
   const [menu, setMenu] = useState([]);
